@@ -1,6 +1,6 @@
 cask "nitsy" do
-  version "0.1.0"
-  sha256 "8069324045b8ec02b45bdc90ee78bbb7a4c3c51cd284a7ac854ebb8a6905c8c8"
+  version "0.1.1"
+  sha256 "eae97599177397b469b8d95b401e4a736302d558644af15a3bf3a8924450e4b6"
 
   url "https://github.com/unibrix/nitsy/releases/download/v#{version}/Nitsy.dmg",
       verified: "github.com/unibrix/nitsy/"
